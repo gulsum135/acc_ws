@@ -49,7 +49,6 @@ def generate_launch_description():
         parameters=[config_file, {
             'speed': LaunchConfiguration('hiz1')
         }],
-        remappings=[('turtle1/cmd_vel', 'sim/turtle1/cmd_vel')],
         output='screen'
     )
 
