@@ -1,0 +1,9 @@
+/kt1/daire_param:
+  ros__parameters:
+    speed: 1.0
+    angular_speed: 1.0
+
+/kt2/daire_param:
+  ros__parameters:
+    speed: 1.5
+    angular_speed: 1.0
